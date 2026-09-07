@@ -200,14 +200,4 @@ class GeneratedGasImageDataset(Dataset):
 
 
 if __name__ == "__main__":
-    # data_path = r"D:\E-nose_DataSet\Work2_12VOCs_DataSet\gas_response_data\1-butanol\train_set_img\10_ppm\1-butanol_10ppm_1.png"
-    # img = im.open(data_path)
-    # img.show()
-    # X = np.arange(150)
-    # kf = KFold(n_splits=5, shuffle=True)
-    # for train_index, test_index in kf.split(X):  # Split data with KFold.
-    #     # print('train_index:%s , test_index: %s ' % (train_index, test_index))
-    #     dataset_train = MyDataset_corssValid(base_data_path, train_index, None, gas_name_array, gas_label)
-    #     dataset_test = MyDataset_corssValid(base_data_path, test_index, None, gas_name_array, gas_label)
-
     List = random.sample(range(0, 120), 10)

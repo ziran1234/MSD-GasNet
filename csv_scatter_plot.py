@@ -291,13 +291,6 @@ def batch_plot_scatter_from_folder(
 
 
 if __name__ == "__main__":
-    cluster_dir = r"E:\上海师范大学本科生科研工作总结-xyr\cluster_3"
-    # batch_plot_scatter_from_folder(
-    #     folder_path=cluster_dir,
-    #     save_dir=cluster_dir,
-    #     recursive=False,
-    #     show=False,
-    # )
     generate_horizontal_gas_legend(
         csv_path=Path(cluster_dir) / "mine_multiscale_only_GASF_img_tsne_cluster_fold5_2026_07_02_19_46_13.csv",
         save_path=Path(cluster_dir) / "legend.png",
